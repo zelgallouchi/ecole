@@ -8,10 +8,7 @@ if (dataForm) {
         e.preventDefault();
         const message = document.getElementById("message").value;
         const userInfos = JSON.parse(localStorage.getItem('userInfos'))
-        const donnees = JSON.parse(localStorage.getItem('formData'))
-        if (!donnees) {
-            localStorage.setItem('formData', JSON.stringify([]))
-        }
+        const donnees = JSON.parse(localStorage.getItem('formData')) || []
         if (userInfos) {
             const name = userInfos?.name
             console.log(name)
