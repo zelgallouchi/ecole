@@ -1,0 +1,202 @@
+* {
+  /* padding: 0; */
+  /* margin: 0; */
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #ffeeee;
+}
+
+
+
+
+
+
+/*header {
+  background-color: #4c2900;
+  color: #ffeeee;
+  text-align: center;
+  padding: 15px 0;
+}*/
+
+header {
+  max-width: 100%;
+  background-color: #4c2900;
+  margin: 10 auto;
+  display: flex;
+  justify-content: space-around;
+  align-items: auto;
+}
+
+
+
+
+
+
+/*nav a {
+  color: #ffeeee;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}*/
+
+.navbar {
+  background-color: #4c2900;
+  padding: 30px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+  padding: 20px 20px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  /* pour rendre l’effet fluide */
+}
+
+/* Effet au survol */
+.navbar a:hover {
+  background-color: #211200;
+  /* change la couleur de fond */
+  transform: scale(1.5);
+  /* grossit légèrement */
+}
+
+
+
+
+
+
+
+
+
+main {
+  padding: 50px;
+  background: white;
+  margin: 50px;
+  border-radius: 10px;
+}
+
+.image {
+  display: block;
+  margin: 20px auto;
+  width: 300px;
+  border-radius: 10px;
+}
+
+.hidden {
+  display: none;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+input,
+textarea,
+button {
+  margin: 10px 0;
+  padding: 8px;
+}
+
+/* secureSection */
+#secureSection {
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+#dataForm {
+  padding: 10px;
+  /* margin: 0 auto; */
+}
+
+textarea#message {
+  padding: 10px;
+  font-size: 18px;
+  outline: none;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#button {
+  background-color: #6b4f36;
+  color: #fff;
+  font-weight: bold;
+  font-size: 18px;
+  border: 0;
+  border-radius: 5px;
+  cursor: pointer;
+  max-width: max-content;
+  padding: 10px 20px;
+  text-align: center;
+}
+
+
+/* mgs */
+#msg {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+#ul-msg {
+  margin: 0;
+  padding: 0;
+}
+
+.li-msg {
+  list-style: none;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.header-msg {
+  border-bottom: 1px solid #ddd;
+  padding: 5px;
+  display: flex;
+  justify-content: space-between;
+
+}
+
+.author-msg {
+  text-transform: capitalize;
+  color: #444;
+  font-weight: bold;
+}
+
+.delete-msg {
+  cursor: pointer;
+}
+
+.content-msg {
+  padding: 0 10px;
+  line-height: 20px;
+}
+
+.date-msg {
+  text-align: right;
+  font-size: 12px;
+  color: #777;
+}
